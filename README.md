@@ -5,7 +5,7 @@
 ---
 
 ## ⚡ About Me
-Senior PHP Programmer / Backend / Full-Stack Web Developer ที่สนใจการออกแบบโครงสร้างระบบและพัฒนาเว็บแอปพลิเคชันให้ทำงานได้เสถียร ดูแลรักษาง่าย และพร้อมใช้งานจริง
+Backend / Full-Stack Web Developer ที่สนใจการออกแบบโครงสร้างระบบและพัฒนาเว็บแอปพลิเคชันให้ทำงานได้เสถียร ดูแลรักษาง่าย และพร้อมใช้งานจริง
 - 🌱 **Currently focusing on:** Laravel, System Architecture & Refactoring, Docker
 - 💼 **Open to:** Software Developer / Web Developer opportunities
 - 📫 **Contact:** [nuttarin.boo@gmail.com](mailto:nuttarin.boo@gmail.com) | [LinkedIn](https://www.linkedin.com/in/nuttarin-boo/)
